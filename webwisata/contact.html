@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Info Pariwisata Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1>Info <span>Pariwisata</span> Indonesia</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="contact.html" class="active">Kontak</a></li>
+                    <li><a href="#" id="favorites-link">Favorit</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contact-page">
+        <a href="index.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Kembali
+        </a>
+
+        <div class="contact-header">
+            <h1 class="contact-title">Contact</h1>
+        </div>
+
+        <div class="contact-container">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nama" class="form-label">Nama Pengguna</label>
+                    <input type="text" id="nama" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan" class="form-label">Pesan atau Saran</label>
+                    <textarea id="pesan" class="form-control" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="copyright">
+                    <p>Copyright ©2025. All Right Reserved.</p>
+                    <p>Info Pariwisata</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

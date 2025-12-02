@@ -1,0 +1,128 @@
+* { box-sizing: border-box; margin:0; padding:0; font-family: Arial, sans-serif; }
+body {
+    background: url("img/ineriemount.jpg") center/cover fixed no-repeat;
+    color: #fff;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    gap:12px;
+    margin-bottom: 18px;
+}
+
+.title {
+    color: #6A3EC7;
+    font-size: 24px;
+    font-weight: 800;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.header-actions {
+    display:flex;
+    gap:10px;
+}
+
+.btn-back, .btn-clear {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    background: #C69AF9;
+    color: #fff;
+    transition: .18s;
+}
+
+.btn-back:hover, .btn-clear:hover { transform: scale(1.03); background:#d9b8ff; }
+
+main { flex:1; }
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.card {
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(6px);
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    color: #fff;
+    display:flex;
+    flex-direction: column;
+    gap:8px;
+}
+
+.card img {
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 0;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.card p {
+    font-size: 13px;
+    margin: 0;
+    color: #f4f4f4;
+}
+
+.card-actions {
+    margin-top: auto;
+    display:flex;
+    gap:8px;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.detail-btn, .remove-btn {
+    padding: 8px 12px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    background: white;
+    color: #444;
+    transition: .15s;
+}
+
+.detail-btn:hover, .remove-btn:hover { transform: scale(1.05); background:#f0e6ff; }
+
+.empty-msg {
+    margin-top: 28px;
+    text-align: center;
+    background: rgba(0,0,0,0.25);
+    padding: 20px;
+    border-radius: 12px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.empty-msg p { margin-bottom: 12px; font-weight:700; color:#fff; }
+
+footer {
+    margin-top: 60px; 
+    padding: 18px;
+    width: 100%;
+    background: #3F2941cc;   
+    color: #ffffff;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    backdrop-filter: blur(6px);
+    font-weight: 500;
+}
+

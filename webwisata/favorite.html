@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Favorite Saya - Info Pariwisata</title>
+    <link rel="stylesheet" href="favorite.css">
+</head>
+<body>
+    <header>
+        <h1 class="title">Tempat Wisata Favorite Saya</h1>
+        <div class="header-actions">
+            <button class="btn-back" onclick="window.location.href='index.html'">← Kembali</button>
+            <button class="btn-clear" id="clearAllBtn">Kosongkan Semua</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="favContainer" class="card-container"></div>
+        <div id="emptyMsg" class="empty-msg" style="display:none;">
+            <p>Belum ada item favorit.</p>
+            <button onclick="window.location.href='index.html'">Jelajahi Wisata</button>
+        </div>
+    </main>
+
+    <footer>©2025. Semua hak dilindungi.</footer>
+
+    <script src="favorite.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFO PARIWISATA INDONESIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 class="title">
+            EXPLORE<br>NUSA TENGGARA TIMUR
+        </h1>
+        <div class="top-bar">
+            <button class="ctc-btn" onclick="goContact()">Contact</button>
+            
+            <button class="fav-btn" onclick="goFavorit()">Favorit</button>
+
+            <div class="search-box">
+                <input id="searchInput" type="text" placeholder="Cari Wisata ...">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <select id="kategoriSelect" class="category-btn">
+                <option value="all">Semua</option>
+                <option value="gunung">Gunung</option>
+                <option value="pantai">Pantai</option>
+                <option value="budaya">Budaya</option>
+                <option value="sejarah">Sejarah</option>
+            </select>
+        </div>
+    </header>
+
+    <section class="card-container" id="cardContainer"></section>
+
+    <footer>
+    <p>Copyright ©2025. All Right Reserved.</p>
+    <p>Info Pariwisata</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
